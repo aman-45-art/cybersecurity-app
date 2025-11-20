@@ -1,0 +1,18 @@
+<!doctype html>
+    <html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quiz</title><link rel="stylesheet" href="/static/style.css"></head>
+    <body>
+    <div class="container">
+      <h2>Cyber Quiz</h2>
+      <form method="POST" action="/submit_quiz">
+        {% for q in questions %}
+          <div class="card">
+            <p><b>{{ q.question }}</b></p>
+            {% for op in q.options %}
+              <label><input type="radio" name="{{ q.question }}" value="{{ op }}"> {{ op }}</label><br>
+            {% endfor %}
+          </div>
+        {% endfor %}
+        <button class="btn">Submit</button>
+      </form>
+    </div>
+    </body></html>

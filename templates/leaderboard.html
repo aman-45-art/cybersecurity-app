@@ -1,0 +1,14 @@
+<!doctype html>
+    <html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Leaderboard</title><link rel="stylesheet" href="/static/style.css"></head>
+    <body>
+    <div class="container">
+      <h2>Top Scorers</h2>
+      <table class="leaderboard">
+        <tr><th>User</th><th>Score</th></tr>
+        {% for u,s in leaders %}
+          <tr><td>{{ u }}</td><td>{{ s }}</td></tr>
+        {% endfor %}
+      </table>
+      <a class="btn" href="/dashboard">Back</a>
+    </div>
+    </body></html>

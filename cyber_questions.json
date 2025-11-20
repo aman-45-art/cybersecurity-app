@@ -1,0 +1,29 @@
+[
+    {
+        "question": "What is phishing?",
+        "options": [
+            "Fake messages to steal info",
+            "A game",
+            "A coding technique"
+        ],
+        "answer": "Fake messages to steal info"
+    },
+    {
+        "question": "What should you do if a stranger sends you a link?",
+        "options": [
+            "Click it",
+            "Ignore/delete it",
+            "Share it"
+        ],
+        "answer": "Ignore/delete it"
+    },
+    {
+        "question": "Which password is strong?",
+        "options": [
+            "12345",
+            "Password1",
+            "Tg@92!kL"
+        ],
+        "answer": "Tg@92!kL"
+    }
+]
